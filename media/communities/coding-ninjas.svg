@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-label="Coding Ninjas">
+  <rect width="640" height="360" fill="#FF6B00"/>
+  <rect x="0" y="0" width="640" height="360" fill="#1A0A2E" opacity="0.15"/>
+  <circle cx="320" cy="120" r="52" fill="#FFFFFF"/>
+  <path d="M298 120 L314 136 L348 98" fill="none" stroke="#FF6B00" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" fill="#FFFFFF">Coding Ninjas</text>
+  <text x="320" y="275" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="600" fill="#FFE0C2">STRUCTURED DSA REPS</text>
+</svg>
